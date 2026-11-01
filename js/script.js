@@ -220,8 +220,11 @@ document.addEventListener('DOMContentLoaded', () => {
         fetch(el.getAttribute('data-include'))
             .then(response => response.text())
             .then(data => {
-                el.innerHTML = data;
-                
+                const temporaryDiv = document.createElement('div');
+                temporaryDiv.innerHTML = data;
+
+                el.replaceWith(...temporaryDiv.childNodes);
+
                 loadedCount++;
 
                 if (loadedCount === includes.length) {
