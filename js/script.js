@@ -31,6 +31,7 @@ const backroomsIndex = [
     { title: "Кімната 2", name: "Двір із вікнами", url: "/normal-pages/rooms/room-2.html" },
     { title: "Кімната 3", name: "Поля ілюзій", url: "/normal-pages/rooms/room-3.html" },
     { title: "Кімната 4", name: "Вежа", url: "/normal-pages/rooms/room-4.html" },
+    { title: "Кімната 5", name: "Карнавал", url: "/normal-pages/room-5.html" },
     { title: "Об'єкт 0", name: "Вікі про Закулісся", url: "/normal-pages/objects/object-0.html" },
     { title: "Об'єкт 1", name: "Мигдальна вода", url: "/normal-pages/objects/object-1.html" },
     { title: "Об'єкт 2", name: "Невизначений ключ", url: "/normal-pages/objects/object-2.html" },
